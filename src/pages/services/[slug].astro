@@ -1,0 +1,6 @@
+---
+import Base from '../../layouts/Base.astro';import Illustration from '../../components/Illustration.astro';import {services,stages} from '../../content';
+export function getStaticPaths(){return services.map(item=>({params:{slug:item.slug},props:{item}}))}
+const {item}=Astro.props;
+---
+<Base title={item.title} description={item.summary}><section class="wrap section detail"><p class="eyebrow">Services</p><h1>{item.title}</h1><p class="lead">{item.summary}</p><Illustration kind={item.kind}/><h2>Business requirements</h2><p>{item.challenge}</p><h2>Engineering approach</h2><p>{item.capabilities}</p><h2>Expected outcomes</h2><p>{item.benefit}</p><h2>Delivery methodology</h2>{stages.map(([title,desc])=><p><strong>{title}.</strong> {desc}</p>)}<p>Scope, architecture and deliverables are agreed after assessment.</p><a href="/contact/" class="button">Discuss Your Project</a><p><a href="/services/">Explore all services</a></p></section></Base>

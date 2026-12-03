@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+const groups = [
+['Enterprise Linux',['Red Hat Enterprise Linux','SUSE Linux Enterprise','AlmaLinux','Rocky Linux','Ubuntu']],
+['Containers & Cloud-Native Platforms',['Red Hat OpenShift','SUSE Rancher','Kubernetes','K3s','Podman']],
+['Virtualization & Private Cloud',['KVM','oVirt','Proxmox','RHOCP-V','Harvester','OpenStack','Virtuozzo','OLVM']],
+['High Availability',['Pacemaker','Patroni','repmgr','HAProxy','Keepalived','Galera','etcd']],
+['Storage',['Ceph','DRBD','Lustre','BeeGFS','GFS2','NFS']],
+['Automation & Networking',['Ansible','Terraform','Linux networking','Open vSwitch','VLAN','Bonding']],
+['Data Services',['PostgreSQL','MariaDB']]] as const;
+---
+<Base title="Technology Ecosystem"><section class="wrap section"><p class="eyebrow">Technology ecosystem</p><h1>Open platforms. Integrated infrastructure.</h1><p class="lead">We work across enterprise infrastructure layers. Platform selection depends on requirements, compatibility, lifecycle and supportability.</p><div class="techgrid">{groups.map(([name,platforms])=><article class="tile"><h3>{name}</h3><ul class="platforms">{platforms.map(platform=><li>{platform}</li>)}</ul></article>)}</div><p>Platform names describe technology coverage, not vendor partnerships or certifications.</p><a class="button" href="/contact/">Discuss Your Project</a></section></Base>

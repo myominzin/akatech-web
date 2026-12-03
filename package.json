@@ -1,0 +1,1 @@
+{"name":"aka-tech-website","version":"2.0.0","private":true,"type":"module","scripts":{"dev":"astro dev","build":"astro build","preview":"astro preview","contact":"node server/contact.mjs"},"dependencies":{"@astrojs/sitemap":"^3.0.0","astro":"^7.4.14","decap-cms-app":"^3.18.0","nodemailer":"^10.6.3"},"devDependencies":{"typescript":"^5.0.0"}}

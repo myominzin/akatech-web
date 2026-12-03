@@ -1,0 +1,5 @@
+---
+import Illustration from './Illustration.astro';
+const {items,base}=Astro.props;
+---
+<div class="catalog">{items.map((item)=><article class="tile"><Illustration kind={item.kind}/><h3>{item.title}</h3><p>{item.summary}</p><a href={`/${base}/${item.slug}/`}>Explore {base==='solutions'?'solution':'service'} <span aria-hidden="true">→</span></a></article>)}</div>
